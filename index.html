@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IRPC Internship</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* --- Reset และจัดการ Scroll หลัก --- */
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Prompt', sans-serif;
+      box-sizing: border-box;
+      overflow-x: hidden;   /* ไม่ให้เลื่อนซ้าย-ขวา */
+      overflow-y: auto;     /* ใช้ scrollbar หลักของเบราว์เซอร์ */
+      background: #fff;
+      color: #333;
+    }
+
+    * {
+      box-sizing: inherit;
+    }
+
+    /* --- กล่องเนื้อหา --- */
+    .highlight-box {
+      max-width: 850px;          /* กว้างสุดบนจอใหญ่ */
+      width: 100%;               /* ยืดเต็มจอถ้าเล็กกว่า */
+      margin: 40px auto;         /* กึ่งกลาง */
+      padding: 30px 40px;
+      border: 2px solid #2D4BA3;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      line-height: 1.8;
+      font-size: 18px;
+      word-wrap: break-word;     /* กันข้อความล้น */
+      overflow: visible;         /* ❌ ไม่มี scrollbar แยก */
+    }
+
+    .highlight-box h2 {
+      text-align: center;
+      color: #2D4BA3;
+      font-weight: 700;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      text-align: justify;
+      text-indent: 1.5em;
+      margin-bottom: 16px;
+    }
+
+    /* --- ข้อความไล่สี --- */
+    .gradient-text, .gradient-green {
+      display: inline;
+      font-weight: 700;
+      text-shadow: 0 0 0.5px rgba(0,0,0,0.1);
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #2D4BA3, #66A1FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .gradient-green {
+      background: linear-gradient(90deg, #00A86B, #66FFB2);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .normal-bold {
+      color: #2D4BA3;
+      font-weight: 700;
+    }
+
+    /* --- Responsive สำหรับมือถือ --- */
+    @media screen and (max-width: 600px) {
+      .highlight-box {
+        padding: 20px;
+        font-size: 16px;
+        margin: 20px 10px;
+      }
+      .highlight-box h2 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="highlight-box">
+    <h2>วัตถุประสงค์และนโยบายการรับนักศึกษาฝึกงานของ IRPC</h2>
+    <p>
+      เพื่อเปิดโอกาสให้นักเรียน นักศึกษาได้เรียนรู้จาก <span class="gradient-text">ประสบการณ์จริงในภาคอุตสาหกรรม</span> พัฒนาทักษะวิชาชีพ การทำงานเป็นทีม และ <span class="gradient-text">ทักษะชีวิต</span> พร้อมเข้าใจ <span class="gradient-text">กระบวนการผลิต</span> และ <span class="gradient-text">มาตรฐานความปลอดภัย</span> ในอุตสาหกรรมปิโตรเคมี 
+      <span class="gradient-green">ปลูกฝังจริยธรรม วินัยในการทำงาน</span> และส่งเสริม <span class="gradient-green">เยาวชนในชุมชนและบุตรหลานพนักงาน</span> 
+      เป็นส่วนหนึ่งของ <span class="gradient-text">ความรับผิดชอบต่อสังคม (CSR)</span> และสนับสนุน <span class="gradient-text">เป้าหมาย SDGs</span> รวมถึงใช้เป็นช่องทางคัดเลือกบุคลากรคุณภาพในอนาคต
+    </p>
+    <p>
+      IRPC เปิดรับนักศึกษาทุกระดับ <span class="gradient-text">ทั้ง ปวช., ปวส., และปริญญาตรี</span> จากทั่วประเทศ โดยพิจารณาเป็นพิเศษสำหรับสถาบันในเครือและชุมชนใกล้เคียง 
+      <span class="gradient-green">ส่งเสริมบุตรหลานพนักงาน</span> ให้ได้เรียนรู้ภายในองค์กร พร้อมพี่เลี้ยงให้คำแนะนำและประเมินผลตลอดการฝึกงาน 
+      ระบบฝึกงานเน้นทั้งด้านวิชาการ ทักษะปฏิบัติ และจริยธรรม <span class="normal-bold">ภายใต้ระเบียบความปลอดภัยอย่างเคร่งครัด</span> 
+      ใช้การฝึกงานเป็นช่องทางสื่อสารภาพลักษณ์องค์กร และ <span class="gradient-green">พัฒนาความร่วมมือกับสถานศึกษา</span> อย่างต่อเนื่อง 
+      โดยเปิดรับอย่างเท่าเทียม พิจารณาจากคุณสมบัติและความพร้อมในการเรียนรู้
+    </p>
+  </div>
+</body>
+</html>
